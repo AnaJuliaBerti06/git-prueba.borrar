@@ -1,0 +1,34 @@
+/*Pseudoelements*/ 
+/*Añade pseudoelemento al inicio o antes*/
+h1::before{
+    content: "💕";
+   
+}
+h1{
+    font-size: 25px;
+}
+
+h1::after{
+    content: "✨";
+}
+
+p::first-line{
+    color: chartreuse;
+    font-weight: bolder;
+    font-size: 30px
+}
+span{
+    font-weight: bolder;
+}
+input::placeholder{
+    color: green;
+    font-style: italic;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.input::after{
+    content: "🔎";
+    position: absolute; /*permite ubicar elementos en cualquier parte que queramos*/
+    transform: translateY(-10%);
+}
+

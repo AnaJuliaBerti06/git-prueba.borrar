@@ -1,0 +1,50 @@
+/*Pseudo class*/
+li{
+   border:solid black 2px 
+}
+
+/* First child */
+li:first-child{
+    color: red;
+    border: none;
+}
+/* Last child */
+li:last-child{
+    color: blueviolet;
+    border: none;
+}
+
+/*definimos a cuales afectamos*/
+
+/*Afectamos al 3er hijo*/
+
+li:nth-child(3){
+    font-size: 24px;
+    color: blue;
+}
+
+/* AFECTA A 5 ITEMS EMPEZANDO DESDE EL PRIMERO */
+/*Cada 5 afecta al primero*/
+li:nth-child(5n+1){
+    text-decoration: line-through;
+}
+
+/*Afecta cada N cantidad de items*/
+/*afecta cada 3 items*/
+li :nth-child(3n){
+    text-transform: uppercase;
+    color: brown;
+}
+
+
+/*Afectando items pares*/
+
+li:nth-child(even){
+background-color: lightblue;
+}
+li:nth-child(odd){
+    background-color: lightgray;
+}
+
+
+

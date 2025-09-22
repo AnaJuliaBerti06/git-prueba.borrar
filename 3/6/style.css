@@ -1,0 +1,17 @@
+.flex-container{
+    display: flex;
+    background-color: gray;
+    border: black;
+    padding: 20px;
+     flex-wrap: nowrap;
+    justify-content: space-around;
+}
+
+.flex-item{
+    background-color: lightgreen;
+    border: 2px solid black;
+    padding: 20px;
+    flex direction: row;
+   
+
+}

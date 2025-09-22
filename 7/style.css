@@ -1,0 +1,86 @@
+body{
+    display: grid;
+    gap: 2rem;
+    padding: 2rem;
+}
+.box{
+    width: 100px;
+    height: 100px;
+    background-color: aquamarine;
+    margin: 0 auto;
+    text-align: center;
+    color: black;
+    cursor: pointer;
+    font-weight: bold;
+    border-radius: 10px;
+}
+/* 1 */
+.animacion-basica:hover{
+    animation-name: fadeIn;
+    animation-duration: 2s;
+    animation-delay: 0s;
+}
+/* Define como funciona la animacion en termino de pasos */
+@keyframes fadeIn{
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+
+/* Fill mode */
+/* Al terminar la animacion se queda con el estilo final*/
+.fill-forwards:hover{
+    animation: crecer 2s forwards;
+}
+
+/* Durante el delay, muestra el estilo inicial antes de que inicie la animacion */
+.fill-backwards:hover{
+    animation: crecer 2s 1s backwards;
+}
+
+/* Aplica forwards + backwards. Durante el delay muestra el from y mantiene el to al final */
+.fill-both:hover{
+    animation: crecer 2s 1s both; /* Corregido */
+}
+
+.fill-none:hover{
+    animation: crecer 2s 1s none; /* Corregido */
+}
+
+@keyframes crecer {
+    from{ transform: scale(0.5); background-color: tomato;}
+    to {transform:scale(1.5); background-color: red; color: white;}
+}
+
+/* Directions */ 
+.direction-normal:hover{
+    animation: girar 2s infinite normal linear;
+}
+.direction-reverse:hover{
+    animation: girar 2s infinite reverse linear;
+}
+.direction-alternate:hover{
+    animation: girar 2s infinite alternate linear;
+}
+@keyframes girar{
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+
+/* 4. iteration count*/
+.repetir-tres:hover img{
+    animation: saltar 5s 3;
+
+}
+
+.repetir-cinco:hover img{
+    animation: saltar 5s 5;
+
+}
+
+@keyframes saltar{ 
+    /* Ejemplo de % */
+    0%{transform: translateY(0)}; 
+    50%{transform: translateY(-30px)};
+    100%{transform: translateY(0);}
+}

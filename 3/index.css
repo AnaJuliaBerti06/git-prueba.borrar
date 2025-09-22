@@ -1,0 +1,69 @@
+/*Regla lo mas general posible*/
+*{
+    padding:0;
+    margin: 0;
+}
+
+
+.index body{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    line-height: 1.6;
+    background-color: rgb(241, 231, 224);
+
+}
+
+.index header{
+background-color: rgb(216, 189, 149);
+color: black;
+padding: 16px 0;
+}
+
+
+.index header h1{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-weight: 600;
+    font-style: italic;
+    text-align: center;
+}
+.index header nav ul li a{
+    font-family: 'Courier New', Courier, monospace;
+    color: blue;
+    text-decoration-: none;
+    padding: 7px;
+}
+
+.index header nav ul{
+        display: flex;
+        justify-content: center;
+}
+.index nav ul li{
+    margin: 0 16px;
+    list-style: none;
+    
+}
+
+.index nav ul li a{
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif ;
+    color: rgb(238, 226, 212);
+    text-decoration: none;
+}
+
+
+.index section{
+    padding: 32px 0;
+}
+
+.index section h2, section p, section ul {
+    text-align: center;
+    color: rgb(124, 77, 43);
+}
+
+footer{
+    background-color: beige;
+    color: black;
+    text-align: center;
+    padding: 5px 0;
+    width: 100%;
+    /* Fixed fija el elemento a un lugar y bottom lo lleva debajo de todo */
+
+}
